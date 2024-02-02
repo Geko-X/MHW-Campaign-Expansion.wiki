@@ -1,3 +1,5 @@
+> # _Anything not included here is as in core rulebook._
+
 # Changes to Combat
 
 ## Player Actions
