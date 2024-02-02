@@ -1,4 +1,4 @@
-> # _Anything not included here is as in core rulebook._
+> # _Anything not included here is as in the core rulebook._
 
 # Changes to Combat
 
